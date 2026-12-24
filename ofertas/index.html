@@ -21,7 +21,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/cabinet-grotesk-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=4">
+<link rel="stylesheet" href="../assets/css/site.css?v=5">
 
 <!-- O tema escolhido vale nas DUAS páginas: o site guarda a escolha em
      localStorage (chave adc-tema), que é por domínio, e o site.js a reaplica.
@@ -310,6 +310,23 @@
     <p>Cada produto abre direto na minha loja no Magalu. Pagamento, entrega e suporte são de lá.</p>
   </header>
 
+  <section class="natal" aria-label="Presentes de Natal">
+    <a class="natal__card" href="https://www.magazinevoce.com.br/magazinesaquatem/selecao/natal2026_principal/?sortOrientation=desc&amp;sortType=soldQuantity" target="_blank" rel="noopener">
+      <picture class="natal__arte">
+        <source media="(max-width: 760px)" srcset="../assets/img/natal-2026-celular.jpg" width="900" height="640">
+        <img src="../assets/img/natal-2026.jpg" alt="" width="1600" height="760" decoding="async">
+      </picture>
+      <span class="natal__texto">
+        <span class="natal__selo">Natal de última hora</span>
+        <span class="natal__titulo">Ainda falta presente?</span>
+        <span class="natal__sub">Veja os mais vendidos do Natal na minha loja no Magalu. Coloque o seu CEP para saber quando chega.</span>
+        <span class="acao natal__acao">Ver os mais vendidos
+          <svg class="icone" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </span>
+      </span>
+    </a>
+  </section>
+
   <p class="ofertas-aviso">
     Não coloco preço aqui de propósito: preço muda de um dia para o outro, e
     número velho na tela vira promessa que eu não posso cumprir. O preço certo
@@ -318,8 +335,8 @@
 
   <section class="carrossel" aria-labelledby="tit-carrossel">
     <div class="carrossel__cabeca">
-      <p class="carrossel__conta" id="tit-carrossel">47 produtos &middot; do mais novo para o mais antigo</p>
-      <!-- validade: 60 dias; 31 fora por idade -->
+      <p class="carrossel__conta" id="tit-carrossel">45 produtos &middot; do mais novo para o mais antigo</p>
+      <!-- validade: 60 dias; 33 fora por idade -->
       <div class="carrossel__setas" id="setas">
         <button class="seta" type="button" id="ant" aria-label="Ver as ofertas anteriores" aria-controls="trilho">
           <svg aria-hidden="true"><use href="#i-ant"></use></svg>
@@ -871,30 +888,6 @@
           </a>
         </div>
       </li>
-      <li class="oferta">
-        <div class="oferta__foto"><img src="https://a-static.mlcdn.com.br/1080x1080/smart-tv-50-tcl-4k-uhd-qled-50p7l-google-tv-2026/magazineluiza/241688900/a4fb4aa65035c97362cae66c4880d9fc.jpg" alt="Smart TV 50&quot; TCL 4K UHD QLED 50P7L Google TV 2026" loading="lazy" decoding="async" width="600" height="600"></div>
-        <div class="oferta__corpo">
-          <h2 class="oferta__nome" title="Smart TV 50&quot; TCL 4K UHD QLED 50P7L Google TV 2026">Smart TV 50&quot; TCL 4K UHD QLED 50P7L Google TV 2026</h2>
-          
-          <p class="oferta__data">Divulgado em 23/10/2026</p>
-          <a class="oferta__botao" href="https://www.magazinevoce.com.br/magazinesaquatem/smart-tv-50-tcl-4k-uhd-qled-50p7l-google-tv-2026/p/241688900/et/elit/?seller_id=magazineluiza" target="_blank" rel="noopener">
-            Ver preço na loja
-            <svg class="icone" aria-hidden="true"><use href="#i-seta"></use></svg>
-          </a>
-        </div>
-      </li>
-      <li class="oferta">
-        <div class="oferta__foto"><img src="https://a-static.mlcdn.com.br/1080x1080/panela-de-pressao-eletrica-6l-electrolux-pcc20-4340ajbr483-rita-lobo/magazineluiza/023301400/1d51fc544b75cf5b1107a87e7e2c0b2e.jpg" alt="Panela de Pressão Elétrica 6L Electrolux PCC20 4340AJBR483 Rita Lobo" loading="lazy" decoding="async" width="600" height="600"></div>
-        <div class="oferta__corpo">
-          <h2 class="oferta__nome" title="Panela de Pressão Elétrica 6L Electrolux PCC20 4340AJBR483 Rita Lobo">Panela de Pressão Elétrica 6L Electrolux PCC20 4340AJBR483 Rita Lobo</h2>
-          
-          <p class="oferta__data">Divulgado em 22/10/2026</p>
-          <a class="oferta__botao" href="https://www.magazinevoce.com.br/magazinesaquatem/panela-de-pressao-eletrica-6l-electrolux-pcc20-4340ajbr483-rita-lobo/p/023301400/ep/eppe/?seller_id=magazineluiza" target="_blank" rel="noopener">
-            Ver preço na loja
-            <svg class="icone" aria-hidden="true"><use href="#i-seta"></use></svg>
-          </a>
-        </div>
-      </li>
     </ul>
   </section>
 
@@ -990,7 +983,7 @@
 })();
 </script>
 
-<!-- gerado em 21/12/2026 19:56 por automacao\gerar-ofertas.ps1
+<!-- gerado em 23/12/2026 22:09 por automacao\gerar-ofertas.ps1
      O rodapé acima foi EXTRAÍDO do index.html, não copiado: mexeu lá, muda aqui. -->
 </body>
 </html>

@@ -1823,3 +1823,36 @@ html.menu-travado body { overflow: hidden; }
 .faixa-1111:hover .faixa-1111__cta, .faixa-1111:focus-visible .faixa-1111__cta { background: #fff; }
 .faixa-1111:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 620px) { .faixa-1111__texto { text-align: center; } }
+
+/* --------------------------------------------------------------------------
+   Natal 2026 (23/12/2026): card grande na pagina principal e na /ofertas/.
+   Cores fixas: o card traz o proprio fundo, entao serve aos dois temas.
+   -------------------------------------------------------------------------- */
+.natal { max-width: 1320px; margin-inline: auto; padding: clamp(24px, 4vw, 48px) clamp(16px, 4vw, 48px); }
+.envelope > .natal { padding: 0; margin-bottom: clamp(26px, 4vh, 44px); }
+.natal__card {
+  position: relative; display: flex; align-items: center; overflow: hidden; isolation: isolate;
+  aspect-ratio: 16 / 7.6; border-radius: var(--r-surface);
+  background: #8E1016; color: #FFF6E0; text-decoration: none;
+  box-shadow: var(--e2), inset 0 0 0 2px rgba(242, 193, 78, .55);
+}
+.natal__arte { position: absolute; inset: 0; z-index: -1; }
+.natal__arte img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transition: transform .6s var(--curva); }
+.natal__texto { display: grid; justify-items: start; gap: clamp(10px, 1.4vw, 18px); width: 42%; padding-left: clamp(24px, 4vw, 60px); }
+.natal__selo {
+  background: #F2C14E; color: #2A0507; border-radius: var(--r-pill); padding: 7px 16px;
+  font-weight: 700; font-size: var(--t-sm);
+}
+.natal__titulo {
+  font-family: var(--display); font-weight: 900; line-height: .98; letter-spacing: -.035em;
+  font-size: clamp(2.3rem, 4.9vw, 4.3rem); text-wrap: balance;
+}
+.natal__sub { font-size: clamp(1rem, 1.3vw, 1.15rem); line-height: 1.45; color: rgba(255, 246, 224, .92); }
+.natal__card:hover .natal__arte img { transform: scale(1.025); }
+.natal__card:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 760px) {
+  .natal__card { flex-direction: column; align-items: stretch; aspect-ratio: auto; background: linear-gradient(#8E1016, #5C070C); }
+  .natal__arte { position: static; aspect-ratio: 900 / 640; }
+  .natal__texto { width: auto; padding: 22px 22px 28px; }
+  .natal__acao { width: 100%; justify-content: center; }
+}
